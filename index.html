@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salão In Belezza - Sua beleza, nossa paixão</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">In Belezza</a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Abrir menu"></button>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="banner-slideshow">
+            <img src="imagens/img1.jpg" alt="modelo loira">
+            <img src="imagens/img2.jpg" alt="modelo morena">
+            <img src="imagens/img3.jpg" alt="tratamento capilar">
+        </div>
+        <div class="banner-content">
+            <h1>Onde a sua beleza floresce.</h1>
+            <p>Descubra os melhores tratamentos e sinta-se renovada.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="sobre" class="section">
+            <div class="sobre-content">
+                <div class="sobre-imagem">
+                    <img src="./imagens/img4.png" alt="Interior do salão In Belezza">
+                </div>
+                <div class="sobre-texto">
+                    <h2 class="section-title">Sobre In Belleza</h2>
+                    <p>
+                        Fundado em 2015, o Salão In Belleza nasceu do sonho de criar um espaço acolhedor e sofisticado, onde cada cliente se sente única. 
+                        Nossa missão é realçar a beleza natural de cada pessoa, utilizando produtos de alta qualidade e as técnicas mais inovadoras do mercado. 
+                        Acreditamos que o cuidado com a beleza é um ato de amor-próprio e estamos aqui para fazer parte da sua jornada.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="section">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-item">
+                    <h3>Corte & Estilo</h3>
+                    <p>Cortes modernos e clássicos, personalizados para o seu estilo.</p>
+                    <span class="preco">a partir de R$ 90,00</span>
+                </div>
+                <div class="servico-item">
+                    <h3>Coloração</h3>
+                    <p>Mechas, luzes e coloração global com as melhores marcas.</p>
+                    <span class="preco">a partir de R$ 180,00</span>
+                </div>
+                <div class="servico-item">
+                    <h3>Manicure & Pedicure</h3>
+                    <p>Cuidados completos para unhas saudáveis e lindas.</p>
+                    <span class="preco">a partir de R$ 60,00</span>
+                </div>
+                <div class="servico-item">
+                    <h3>Tratamentos Capilares</h3>
+                    <p>Hidratação, reconstrução e nutrição para fios revitalizados.</p>
+                    <span class="preco">a partir de R$ 120,00</span>
+                </div>
+                <div class="servico-item">
+                    <h3>Maquiagem Profissional</h3>
+                    <p>Looks para todas as ocasiões, do casual ao evento de gala.</p>
+                    <span class="preco">a partir de R$ 150,00</span>
+                </div>
+                <div class="servico-item">
+                    <h3>Design de Sobrancelhas</h3>
+                    <p>Harmonização do olhar com técnicas de pinça e cera.</p>
+                    <span class="preco">a partir de R$ 45,00</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section">
+            <h2 class="section-title">Entre em Contato</h2>
+            <form class="contact-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" name="telefone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>In Belleza</h3>
+                    <p>Av Conselheiro Nébias, 123, Vila Matias</p>
+                    <p>Santos, SP - CEP 000000-111</p>
+                    <p>Telefone: (13) 4321-4321</p>
+                    <p>E-mail: contato@inbelleza.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Siga-nos</h3>
+                    <div class="social-links">
+                       <a href="#">Instagram</a>
+                       <a href="#">Facebook</a>
+                       <a href="#">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Salão In Belleza. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--<script src="script.js"></script>-->
+</body>
+</html>
